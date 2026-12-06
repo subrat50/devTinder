@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/updateuser
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\":\"6ae42ce0d2e0bfa5eb9ced68\",\r
+
+    \    \"age\":26\r
+
+    }"
+order: 4000

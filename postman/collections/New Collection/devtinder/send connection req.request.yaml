@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:3000/sendConnectionRequest
+method: POST
+order: 6000
